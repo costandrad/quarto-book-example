@@ -12,8 +12,12 @@ book:
     - intro.qmd
     - summary.qmd
     - references.qmd
-
+  license: "CC BY-SA"
+  page-footer: CC-BY-SA-4.0 (2026) Igo da Costa Andrade
+    
+lang: pt-br
 bibliography: references.bib
+csl: abnt.csl
 
 format:
   html:

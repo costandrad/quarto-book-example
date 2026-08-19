@@ -3,7 +3,7 @@
     "path": "~/Documentos/R/quarto-book-example/index.qmd",
     "project_path": "index.qmd",
     "type": "quarto_markdown",
-    "hash": "218391800",
+    "hash": "0",
     "contents": "",
     "dirty": false,
     "created": 1787161011718.0,
@@ -21,11 +21,11 @@
         "scrollLine": "0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1787161216,
+    "lastKnownWriteTime": 1787165367,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1787161216812,
+    "last_content_update": 1787165367,
     "read_only": false,
     "read_only_alternatives": []
 }
