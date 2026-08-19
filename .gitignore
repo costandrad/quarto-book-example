@@ -1,0 +1,76 @@
+# ==========================================
+# Quarto (Arquivos e Pastas de Rendereço)
+# ==========================================
+# Diretórios gerados na compilação do site/livro
+/_book/
+/_site/
+/.quarto/
+
+# Cache do Quarto (código R/Python executado)
+/*_cache/
+/*_files/
+
+# Arquivos congelados do Quarto (se usar a funcionalidade freeze)
+# Descomente a linha abaixo se NÃO quiser versionar o estado congelado:
+# /_freeze/
+
+# ==========================================
+# R & RStudio
+# ==========================================
+# Arquivos de histórico e workspace do R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Dependências gerenciadas pelo renv
+renv/library/
+renv/python/
+renv/staging/
+
+# Pacotes compilados
+*.so
+*.dll
+*.dylib
+
+# ==========================================
+# Python
+# ==========================================
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# Cache do Python e pacotes
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Ambientes Anaconda / Conda
+.conda/
+
+# Jupyter Notebook / Quarto checkpoints
+.ipynb_checkpoints/
+
+# ==========================================
+# Segredos e Variáveis de Ambiente
+# ==========================================
+# NUNCA inclua chaves de API ou senhas no git
+.env
+*.env
+*.secret
+
+# ==========================================
+# Arquivos do Sistema Operacional
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSSharedFileList
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
