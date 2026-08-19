@@ -1,5 +1,11 @@
 # Introduction
 
+Esta é a fórmula de Báskara:
+
+$$
+x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
 This is a book created from markdown and executable code.
 
 See @knuth84 for additional discussion of literate programming.
